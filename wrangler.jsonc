@@ -1,7 +1,7 @@
 {
-  // Cloudflare Pages: build with `npm run build`, output directory `dist`.
-  // Deploy from the CLI with: npx wrangler pages deploy dist
-  "name": "priyanka-portfolio",
+  "name": "priyanka-kethireddy",
   "compatibility_date": "2026-12-14",
-  "pages_build_output_dir": "./dist"
+  "assets": {
+    "directory": "./dist"
+  }
 }
